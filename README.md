@@ -4,10 +4,20 @@ My most ambitious project yet.
 
 A portable, provider-independent cognitive ecosystem with persistent identity, interconnected memory, hybrid AI and controlled autonomous development.
 
-## Licensing policy
+## Licensing
 
-Source-available dual licensing: PolyForm Noncommercial 1.0.0 for community use, with separate paid commercial agreements. See https://polyformproject.org/licenses/noncommercial/1.0.0/. Formal license text and contributor agreement pending installation and review; no commercial license is granted by this README. Brain data remains private and user-owned.
+[PolyForm Noncommercial 1.0.0](LICENSE) community license; separate paid commercial agreements. Source-available, not OSI open source. Earlier Apache-licensed revisions retain their original grants. Commercial agreement and contributor agreement pending review. Brain data remains private and user-owned.
 
 ## Development
 
-Design and bootstrap phase. Cross-platform Rust core proposed; portable memory and graph storage first. See SPECIFICATION.md and HANDOFF.md when available.
+Requirements baseline; no production code yet. Proposed Rust core.
+
+- [Specification](SPECIFICATION.md)
+- [Architecture](ARCHITECTURE.md)
+- [Portable format](MIND_FORMAT.md)
+- [Security](SECURITY.md)
+- [Cognition](COGNITION.md)
+- [Collaboration](COLLABORATION.md)
+- [Roadmap](ROADMAP.md)
+- [Handoff](HANDOFF.md)
+- [Contributing](CONTRIBUTING.md)
