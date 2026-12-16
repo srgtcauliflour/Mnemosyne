@@ -1,0 +1,2 @@
+# Collaboration
+Independent identities; no shared mutable brain state or automatic sync. Support peer, hierarchical and temporary team roles. Exchange signed, attributed messages with explicit recipient, purpose, scope and provenance. Incoming data remains untrusted and does not confer permissions. Delegation cannot exceed delegator authority; no reproduction. Transport and signature format pending protocol design.
