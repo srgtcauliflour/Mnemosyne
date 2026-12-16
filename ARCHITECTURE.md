@@ -1,0 +1,4 @@
+# Architecture
+Proposed Rust workspace: mind-format (manifest and validation), mind-store (SQLite and objects), mind-policy (capabilities), mind-ingest (adapters), mind-cognition (scheduler and reasoning), mind-provider (inference), mind-cli (human-controlled operations). Dependencies flow toward storage and policy interfaces, never from policy to model output.
+SQLite graph nodes and typed edges, append-only provenance events, immutable content-addressed objects, rebuildable semantic indexes. SHA-256 content hashes, Zstandard compression, authenticated encryption using reviewed libraries. Local inference via llama.cpp adapter proposed; remote inference via scoped provider adapters. SwiftUI and Tauri clients later. All external side effects pass policy enforcement outside model control.
+Identity and package format versioned independently. Offline access to stored data does not imply offline hosted inference. OS background restrictions respected.

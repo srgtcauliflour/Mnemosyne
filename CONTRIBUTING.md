@@ -1,0 +1,2 @@
+# Contributions
+Community contributions are welcome in principle. A contributor agreement allowing commercial relicensing is planned but not yet approved; do not merge external contributions until rights are clarified. Do not submit private brain packages, secrets or personal data. Changes require tests, documentation and handoff updates. Commercial terms are negotiated separately; no prices or binding agreement are published here.
