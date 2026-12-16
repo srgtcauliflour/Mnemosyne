@@ -11,3 +11,7 @@ Source-available dual licensing: PolyForm Noncommercial 1.0.0 for community use,
 ## Development
 
 Design and bootstrap phase. Cross-platform Rust core proposed; portable memory and graph storage first. See SPECIFICATION.md and HANDOFF.md when available.
+
+## Codex development handoff
+
+Start with [AGENTS.md](AGENTS.md) and the [comprehensive Codex handoff](CODEX_HANDOFF.md). The foundation specifications remain under review in [PR #1](https://github.com/srgtcauliflour/Mnemosyne/pull/1).
